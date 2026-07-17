@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+.corpo {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo {
+    border-bottom: 1px solid #eee;
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo_grande {
+    height: 50px;
+}
+
+.menu {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li {
+    margin: 0 20px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #1c3b8c;
+    font-weight: bold;
+}
+
+.espaco {
+    width: 100px;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.foto_carro {
+    width: 100%;
+    max-width: 1100px;
+    margin-bottom: 20px;
+}
+
+.texto_carro {
+    font-size: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.video_principal {
+    margin-bottom: 40px;
+}
+
+.video_youtube {
+    width: 100%;
+    max-width: 1000px;
+    height: 500px;
+}
+
+.texto_video {
+    margin-top: 20px;
+    max-width: 900px;
+    margin: 20px auto 0;
+}
+
+.lista_carros {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.item_carro {
+    width: 30%;
+    text-align: center;
+}
+
+.img_carro {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.info_carro {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.nomes h3 {
+    color: #1c3b8c;
+    font-size: 14px;
+}
+
+.nomes p {
+    font-size: 13px;
+    color: #666;
+}
+
+.icone_info {
+    height: 18px;
+}
+
+.botao_comparar, .botao_enviar {
+    background-color: #1c3b8c;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin: 20px auto;
+}
+
+.botao_comparar:hover, .botao_enviar:hover {
+    background-color: #001f5c; /* Azul mais escuro */
+}
+
+.botao_comparar:active, .botao_enviar:active {
+    transform: scale(0.95);
+}
+
+.conteudo_contato {
+    flex: 1;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    gap: 50px;
+    align-items: center; /* Centraliza verticalmente para a imagem não esticar */
+}
+
+.foto_contato {
+    width: 45%; /* Reduzi um pouco a largura */
+    max-height: 400px; /* Limitei a altura para não esticar */
+    object-fit: contain; /* Garante que a imagem não distorça */
+}
+
+.formulario_contato {
+    width: 50%;
+}
+
+.titulo_form {
+    color: #1c3b8c;
+    margin-bottom: 20px;
+}
+
+.formulario_contato input, 
+.formulario_contato select, 
+.formulario_contato textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.rodape {
+    background-color: #1c3b8c;
+    color: white;
+    padding: 15px 10px;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes {
+    display: flex;
+    align-items: center;
+}
+
+.redes span {
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.redes img {
+    height: 22px;
+    margin: 0 5px;
+    filter: brightness(0) invert(1);
+}
+
+.copy {
+    font-size: 11px;
+}
+
+.logo_pequena {
+    height: 35px;
+}
+
+@media (max-width: 900px) {
+    .topo, .rodape, .lista_carros, .conteudo_contato {
+        flex-direction: column;
+        text-align: center;
+    }
+    .menu { margin-top: 10px; }
+    .espaco { display: none; }
+    .item_carro, .foto_contato, .formulario_contato { width: 100%; }
+    .video_youtube { height: 300px; }
+    .redes { justify-content: center; margin-bottom: 10px; }
+    .logo_pequena { margin-top: 10px; }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="corpo">
+    <header class="topo">
+        <img src="assets/Logo da ford(grande).png" alt="Ford Logo" class="logo_grande">
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lancamento.html">Lançamento</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="espaco"></div>
+    </header>
+
+    <main class="conteudo_contato">
+        <img src="assets/ranger_xls.jpg" alt="Ford Ranger XLS" class="foto_contato">
+        
+        <section class="formulario_contato">
+            <h2 class="titulo_form">Sobre você</h2>
+            <form action="#">
+                <input type="text" placeholder="NOME" required>
+                <input type="email" placeholder="EMAIL" required>
+                <input type="tel" placeholder="TELEFONE">
+                
+                <select required>
+                    <option value="" disabled selected>TIPO DE CONTATO</option>
+                    <option value="elogio">ELOGIO</option>
+                    <option value="reclamacao">RECLAMAÇÃO</option>
+                    <option value="solicitacao">SOLICITAÇÃO</option>
+                </select>
+
+                <textarea placeholder="MENSAGEM" rows="5" required></textarea>
+                
+                <button type="submit" class="botao_enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <section class="redes">
+            <span>Redes Sociais</span>
+            <a href="https://www.facebook.com/fordbrasil" target="_blank"><img src="assets/Logo do facebook.png" alt="Facebook"></a>
+            <a href="https://www.instagram.com/fordbrasil" target="_blank"><img src="assets/Logo do Instagram.png" alt="Instagram"></a>
+            <a href="https://www.youtube.com/user/fordbrasil" target="_blank"><img src="assets/Logo do youtube.png" alt="YouTube"></a>
+        </section>
+        <p class="copy">Copyright © 2026 Ford Motor Company - Todos os direitos reservados</p>
+        <img src="assets/Logo da ford (pequeno).png" alt="Ford Logo Small" class="logo_pequena">
+    </footer>
+</body>
+</html>
